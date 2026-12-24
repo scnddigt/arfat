@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Arfat by Riziq — Batik Riziq</title>
+  <meta name="description"
+    content="Portofolio resmi toko busana Arfat by Riziq, bagian dari Batik Riziq. Temukan koleksi batik dan busana pilihan, cara pemesanan, serta layanan seragam.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navigasi Atas -->
+  <nav class="navbar" aria-label="Navigasi utama">
+    <div class="w nav-inner">
+      <a class="brand" href="#beranda">ARFAT</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#koleksi">Koleksi</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#lokasi">Lokasi</a></li>
+        <li><a href="#keunggulan">Keunggulan</a></li>
+        <li><a href="#cara-pesan">Cara Pesan</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema tampilan">Tema</button>
+        <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-expanded="false"
+          aria-controls="navLinks">Menu</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="beranda">
+    <div class="w hero-inner">
+      <p class="eyebrow">Bagian dari Batik Riziq</p>
+      <h1>ARFAT</h1>
+      <p class="hero-sub">by Riziq — Busana &amp; Batik Pilihan</p>
+      <p class="hero-desc">
+        Hadir membawa perpaduan motif batik bernilai tradisi dengan potongan rapi yang nyaman dipakai
+        untuk kegiatan harian, acara keluarga, hingga momen istimewa.
+      </p>
+      <div class="btn-group">
+        <a class="b f"
+          href="https://wa.me/62821114145577?text=Halo%20Arfat%20by%20Riziq%2C%20saya%20ingin%20melihat%20katalog%20terbaru."
+          target="_blank" rel="noopener noreferrer">Chat di WhatsApp</a>
+        <a class="b" href="https://t.me/batikarfat" target="_blank" rel="noopener noreferrer">Lihat di Telegram</a>
+        <a class="b" href="#koleksi">Jelajahi Koleksi</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Strip Sorotan -->
+  <div class="highlights" aria-label="Ringkasan layanan">
+    <div class="w highlights-grid">
+      <div class="highlight-item">
+        <strong>Motif Pilihan</strong>
+        <span>Karakter klasik hingga modern</span>
+      </div>
+      <div class="highlight-item">
+        <strong>Jahitan Rapi</strong>
+        <span>Diperiksa sebelum dikirim</span>
+      </div>
+      <div class="highlight-item">
+        <strong>Satuan &amp; Seragam</strong>
+        <span>Melayani keluarga maupun acara</span>
+      </div>
+      <div class="highlight-item">
+        <strong>Respons Cepat</strong>
+        <span>Konsultasi langsung lewat WhatsApp</span>
+      </div>
+    </div>
+  </div>
+
+  <main class="w">
+    <!-- Tentang Kami -->
+    <section id="tentang">
+      <div class="about-layout">
+        <figure class="about-media">
+          <!-- Ganti src di bawah dengan foto-arfat.jpg di folder yang sama,
+               ATAU tempel kembali string data:image/jpeg;base64,... dari baris 36 file lamamu -->
+          <img src="../img/toko.jpeg" alt="Koleksi busana Arfat by Riziq — Batik Riziq">
+          <figcaption>Koleksi pilihan Arfat by Riziq — Batik Riziq</figcaption>
+        </figure>
+
+        <div class="about-text">
+          <p class="section-kicker">Mengenal Kami</p>
+          <h2>Tentang Kami</h2>
+          <p>
+            <strong>Arfat by Riziq</strong> adalah lini dan toko busana di bawah naungan
+            <strong>Batik Riziq</strong>. Kami berfokus menghadirkan pakaian batik dan busana
+            sopan yang tidak hanya menarik dipandang, tetapi juga terasa nyaman dipakai sepanjang hari.
+          </p>
+          <p>
+            Setiap koleksi dipilih dari bahan yang adem serta motif yang mudah dipadukan—cocok untuk
+            menemani aktivitas kerja, silaturahmi, acara resmi, hingga kebutuhan seragam bersama orang-orang terdekat.
+          </p>
+          <blockquote class="brand-quote">
+            “Busana yang baik membuat pemakainya merasa tenang, rapi, dan bangga mengenakan warisan motif Nusantara.”
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katalog Koleksi -->
+    <section id="koleksi">
+      <div class="section-head">
+        <p class="section-kicker">Katalog Pilihan</p>
+        <h2>Koleksi Unggulan</h2>
+        <p class="lead">
+          Berikut beberapa kategori busana yang tersedia. Pilih kategori di bawah untuk menyaring tampilan,
+          atau hubungi kami untuk menanyakan motif dan stok terbaru.
+        </p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter kategori koleksi">
+        <button class="filter-btn active" type="button" data-filter="semua" aria-pressed="true">Semua</button>
+        <button class="filter-btn" type="button" data-filter="kemeja" aria-pressed="false">Kemeja</button>
+        <button class="filter-btn" type="button" data-filter="tunik" aria-pressed="false">Tunik &amp; Dress</button>
+        <button class="filter-btn" type="button" data-filter="sarimbit" aria-pressed="false">Sarimbit</button>
+        <button class="filter-btn" type="button" data-filter="kain" aria-pressed="false">Kain &amp; Custom</button>
+      </div>
+
+      <div class="catalog-grid">
+        <article class="card" data-category="kemeja">
+          <div class="card-thumb motif-parang" role="img" aria-label="Kemeja Batik Lengan Panjang" style="background:url(../img/kemeja-panjang.jpg) center 25%/cover no-repeat">
+            <span class="card-badge">Kemeja</span>
+          </div>
+          <div class="card-body">
+            <h3>Kemeja Batik Lengan Panjang</h3>
+            <p>Kemeja hitam lengan panjang dengan motif krem, rapi untuk kerja dan acara resmi.</p>
+            <div class="card-meta">
+<span>Bahan, ukuran &amp; harga: tanya admin</span>
+</div>
+            <a class="b outline-theme"
+              href="https://wa.me/62821114145577?text=Halo%2C%20saya%20ingin%20tanya%20Kemeja%20Batik%20Lengan%20Panjang."
+              target="_blank" rel="noopener noreferrer">Tanya di WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="kemeja">
+          <div class="card-thumb motif-kawung" role="img" aria-label="Kemeja Batik Lengan Pendek" style="background:url(../img/kemeja-pendek.jpg) center 25%/cover no-repeat">
+            <span class="card-badge">Kemeja</span>
+          </div>
+          <div class="card-body">
+            <h3>Kemeja Batik Lengan Pendek</h3>
+            <p>Kemeja lengan pendek bermotif putih dan biru, nyaman untuk harian maupun acara santai.</p>
+            <div class="card-meta">
+<span>Bahan, ukuran &amp; harga: tanya admin</span>
+</div>
+            <a class="b outline-theme"
+              href="https://wa.me/62821114145577?text=Halo%2C%20saya%20ingin%20tanya%20Kemeja%20Batik%20Lengan%20Pendek."
+              target="_blank" rel="noopener noreferrer">Tanya di WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="tunik">
+          <div class="card-thumb motif-sogan" role="img" aria-label="Tunik Batik Marun &amp; Biru" style="background:url(../img/tunik-marun-biru.jpg) center 25%/cover no-repeat">
+            <span class="card-badge">Tunik &amp; Dress</span>
+          </div>
+          <div class="card-body">
+            <h3>Tunik Batik Marun &amp; Biru</h3>
+            <p>Tunik lengan panjang dalam pilihan warna marun dan biru.</p>
+            <div class="card-meta">
+<span>Bahan, ukuran &amp; harga: tanya admin</span>
+</div>
+            <a class="b outline-theme"
+              href="https://wa.me/62821114145577?text=Halo%2C%20saya%20ingin%20tanya%20Tunik%20Batik%20Marun%20%26%20Biru."
+              target="_blank" rel="noopener noreferrer">Tanya di WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="tunik">
+          <div class="card-thumb" role="img" aria-label="Atasan Batik Merah Hitam" style="background:url(../img/atasan-merah-hitam.jpg) center 25%/cover no-repeat">
+            <span class="card-badge">Tunik &amp; Dress</span>
+          </div>
+          <div class="card-body">
+            <h3>Atasan Batik Merah Hitam</h3>
+            <p>Motif bunga merah di atas dasar hitam, tampil berani dan berkelas.</p>
+            <div class="card-meta">
+<span>Bahan, ukuran &amp; harga: tanya admin</span>
+</div>
+            <a class="b outline-theme"
+              href="https://wa.me/62821114145577?text=Halo%2C%20saya%20ingin%20tanya%20Atasan%20Batik%20Merah%20Hitam."
+              target="_blank" rel="noopener noreferrer">Tanya di WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="sarimbit">
+          <div class="card-thumb motif-parang" role="img" aria-label="Sarimbit Hitam Krem" style="background:url(../img/sarimbit.jpg) center 25%/cover no-repeat">
+            <span class="card-badge">Sarimbit</span>
+          </div>
+          <div class="card-body">
+            <h3>Sarimbit Hitam Krem</h3>
+            <p>Sepasang busana senada untuk pasangan, cocok untuk kondangan dan acara keluarga.</p>
+            <div class="card-meta">
+<span>Bahan, ukuran &amp; harga: tanya admin</span>
+</div>
+            <a class="b outline-theme"
+              href="https://wa.me/62821114145577?text=Halo%2C%20saya%20ingin%20tanya%20Sarimbit%20Hitam%20Krem."
+              target="_blank" rel="noopener noreferrer">Tanya di WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="kain">
+          <div class="card-thumb motif-sogan" role="img" aria-label="Motif Lain &amp; Pesanan Khusus" style="background:url(../img/koleksi-toko.jpg) center 25%/cover no-repeat">
+            <span class="card-badge">Kain &amp; Custom</span>
+          </div>
+          <div class="card-body">
+            <h3>Motif Lain &amp; Pesanan Khusus</h3>
+            <p>Masih banyak motif di toko. Tanyakan pilihan dan pesanan khusus lewat WhatsApp.</p>
+            <div class="card-meta">
+<span>Bahan, ukuran &amp; harga: tanya admin</span>
+</div>
+            <a class="b outline-theme"
+              href="https://wa.me/62821114145577?text=Halo%2C%20saya%20ingin%20tanya%20Motif%20Lain%20%26%20Pesanan%20Khusus."
+              target="_blank" rel="noopener noreferrer">Tanya di WhatsApp</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Keunggulan -->
+    <section id="video">
+<h2>Video Produk</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px">
+<video src="../video/video1.mp4" controls playsinline preload="metadata" aria-label="Video produk 1" style="width:100%;max-width:340px;aspect-ratio:9/16;background:#000;border:1px solid #d2af62"></video>
+</div>
+</section>
+
+    <section id="keunggulan">
+      <div class="section-head">
+        <p class="section-kicker">Alasan Memilih Kami</p>
+        <h2>Keunggulan Arfat by Riziq</h2>
+      </div>
+      <div class="g">
+        <div>
+          <h3>Bahan Nyaman</h3>
+          <p>Dipilih dari kain yang adem, menyerap keringat, dan nyaman dikenakan dari pagi hingga malam.</p>
+        </div>
+        <div>
+          <h3>Motif Berkarakter</h3>
+          <p>Kurasi warna dan motif yang timeless sehingga tetap pantas dipakai di berbagai kesempatan.</p>
+        </div>
+        <div>
+          <h3>Jahitan Detail</h3>
+          <p>Proses finishing diperhatikan agar motif tetap selaras di bagian sambungan dan kancing.</p>
+        </div>
+        <div>
+          <h3>Pemesanan Mudah</h3>
+          <p>Tanya stok, ukuran, maupun foto detail produk langsung dengan admin tanpa proses yang rumit.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cara Pemesanan -->
+    <section id="cara-pesan">
+      <div class="section-head">
+        <p class="section-kicker">Langkah Mudah</p>
+        <h2>Cara Pemesanan</h2>
+        <p class="lead">Cukup empat langkah singkat untuk mendapatkan busana pilihan dari Arfat by Riziq.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3>Pilih Koleksi</h3>
+          <p>Lihat kategori di halaman ini atau cek pembaruan katalog melalui kanal Telegram kami.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3>Hubungi Admin</h3>
+          <p>Kirim pesan ke WhatsApp untuk memastikan ketersediaan motif, ukuran, dan detail bahan.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3>Konfirmasi Pesanan</h3>
+          <p>Setelah rincian produk dan ongkos kirim disepakati, selesaikan konfirmasi pembayaran.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <h3>Kemas &amp; Kirim</h3>
+          <p>Pesanan diperiksa ulang, dikemas rapi, lalu dikirim sesuai alamat tujuan Anda.</p>
+        </div>
+      </div>
+    </section>
+  <section id="lokasi">
+  <h2>Lokasi Toko</h2>
+  <p class="lead">Jl. Raya Kertijayan No.702, Kertijayan, Kec. Buaran, Kabupaten Pekalongan. Buka Senin - Sabtu, 08.00 - 17.00.</p>
+  <iframe title="Peta lokasi Arfat by Riziq" src="https://maps.google.com/maps?q=Jl.%20Raya%20Kertijayan%20No.702%2C%20Kertijayan%2C%20Buaran%2C%20Kabupaten%20Pekalongan%2C%20Jawa%20Tengah%2051171&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;height:380px;border:0;border-radius:14px;margin:1.5rem 0"></iframe>
+  <a class="b f" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Raya%20Kertijayan%20No.702%2C%20Kertijayan%2C%20Buaran%2C%20Kabupaten%20Pekalongan%2C%20Jawa%20Tengah%2051171" target="_blank" rel="noopener noreferrer">Buka di Google Maps</a>
+</section>
+  </main>
+
+  <!-- Banner Pesanan Khusus -->
+  <div class="banner-section">
+    <div class="w banner-inner">
+      <div class="banner-copy">
+        <h2>Butuh Seragam Keluarga atau Acara?</h2>
+        <p>
+          Kami melayani konsultasi motif dan kebutuhan ukuran untuk acara pernikahan, pengajian,
+          komunitas, maupun seragam instansi. Hubungi kami lebih awal agar pilihan motif lebih leluasa.
+        </p>
+      </div>
+      <a class="b f"
+        href="https://wa.me/62821114145577?text=Halo%20Arfat%20by%20Riziq%2C%20saya%20ingin%20konsultasi%20pesanan%20seragam."
+        target="_blank" rel="noopener noreferrer">Konsultasi Seragam</a>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="w">
+    <section id="faq">
+      <div class="section-head">
+        <p class="section-kicker">Informasi Tambahan</p>
+        <h2>Pertanyaan yang Sering Diajukan</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Bagaimana cara mengecek stok dan foto terbaru?</summary>
+          <p>
+            Katalog terbaru rutin diperbarui di Telegram kami (@batikarfat). Untuk memastikan ketersediaan
+            motif dan ukuran secara langsung, Anda dapat menghubungi admin melalui WhatsApp.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>Apakah melayani pengiriman ke luar kota?</summary>
+          <p>
+            Ya, pengiriman dapat dilakukan ke berbagai kota menggunakan jasa ekspedisi.
+            [Tambahkan nama ekspedisi yang biasa digunakan, jika perlu.]
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>Bagaimana cara merawat busana batik agar warnanya awet?</summary>
+          <p>
+            Cuci lembut secara terpisah menggunakan sabun berbahan ringan tanpa pemutih,
+            hindari perasan yang terlalu keras, lalu jemur di tempat teduh yang tidak terkena sinar matahari langsung.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>Apakah bisa memesan ukuran khusus atau dalam jumlah banyak?</summary>
+          <p>
+            Silakan diskusikan kebutuhan ukuran dan jumlah pesanan terlebih dahulu melalui WhatsApp
+            agar kami dapat mengecek ketersediaan bahan dan estimasi waktu pengerjaannya.
+          </p>
+        </details>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer id="kontak">
+    <div class="w">
+      <div class="footer-grid">
+        <div>
+          <h2>Arfat by Riziq</h2>
+          <p>Bagian dari Batik Riziq — menghadirkan pilihan busana dan motif batik yang rapi, nyaman, serta berkarakter.
+          </p>
+          <div class="footer-cta">
+            <a class="b f" href="https://wa.me/62821114145577" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="b" href="https://t.me/batikarfat" target="_blank" rel="noopener noreferrer">Telegram</a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Navigasi</h3>
+          <ul class="footer-links">
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#koleksi">Koleksi Unggulan</a></li>
+            <li><a href="#keunggulan">Keunggulan</a></li>
+            <li><a href="#cara-pesan">Cara Pemesanan</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Kontak &amp; Toko</h3>
+          <p>Telegram: <a href="https://t.me/batikarfat" target="_blank" rel="noopener noreferrer">@batikarfat</a></p>
+          <p>WhatsApp: <a href="https://wa.me/62821114145577" target="_blank" rel="noopener noreferrer">+62 8211-1414-5577</a></p>
+          <p>Alamat: Jl. Raya Kertijayan No.702, Jayan Tengah, Kertijayan, Kec. Buaran, Kabupaten Pekalongan, Jawa Tengah 51171</p>
+          <p>Jam Layanan: Senin - Sabtu, jam 08.00 - 17.00</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 Arfat by Riziq — Bagian dari Batik Riziq.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tombol WhatsApp Mengambang -->
+  <a class="wa-float" href="https://wa.me/62821114145577?text=Halo%20Arfat%20by%20Riziq%2C%20saya%20ingin%20bertanya."
+    target="_blank" rel="noopener noreferrer" aria-label="Hubungi kami lewat WhatsApp">
+    Chat WhatsApp
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
