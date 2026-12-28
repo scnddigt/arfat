@@ -75,4 +75,31 @@
       });
     });
   });
+
+  // 4. Video: tampilkan maksimal 3, sisanya lewat tombol
+  var videos = document.querySelectorAll("#video video");
+  var moreBtn = document.getElementById("videoMore");
+  var MAX_VIDEO = 3;
+
+  if (moreBtn && videos.length > MAX_VIDEO) {
+    var showAll = false;
+
+    function renderVideos() {
+      videos.forEach(function (video, i) {
+        video.hidden = !showAll && i >= MAX_VIDEO;
+        if (video.hidden) video.pause();
+      });
+      moreBtn.textContent = showAll ? "Lihat lebih sedikit" : "Lihat lebih banyak";
+      moreBtn.setAttribute("aria-expanded", String(showAll));
+    }
+
+    moreBtn.hidden = false;
+    renderVideos();
+
+    moreBtn.addEventListener("click", function () {
+      showAll = !showAll;
+      renderVideos();
+      if (!showAll) document.getElementById("video").scrollIntoView();
+    });
+  }
 })();
